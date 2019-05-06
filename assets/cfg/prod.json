@@ -1,0 +1,5 @@
+{
+  "env": "PROD",
+  "production": "true",
+  "baseurl":"http://localhost:1337"
+}
